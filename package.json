@@ -1,0 +1,41 @@
+{
+  "name": "xby-currency-and-oil",
+  "version": "1.0.0",
+  "description": "Zenrus MCP Server 是一个提供实时货币汇率和石油价格的服务器，支持多种计算功能，适用于金融分析和自动化工具集成。",
+  "keywords": [
+    "xby-currency-and-oil",
+    "xby",
+    "currency",
+    "and",
+    "oil",
+    "货币",
+    "与",
+    "石油价格",
+    "服务"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "cordis.patch.yml"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xby_skill/xby-currency-and-oil.git"
+  },
+  "homepage": "",
+  "bugs": {
+    "url": "https://github.com/xby_skill/xby-currency-and-oil/issues"
+  },
+  "author": "",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
